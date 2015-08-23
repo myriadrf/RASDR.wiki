@@ -10,7 +10,7 @@ This page keeps track of the RASDR units that are part of the Beta Program / SAR
 | 004-0008 | no | no | David Fields | |
 | ?-000n | ? | ? | Michel Tossaint | Ijsselstein, Netherlands |
 | ?-000m | ? | no | Paul Oxley | using his own case |
-| ?-0015 | no | yes | Ken Redkap | Protocase with high-quality digital print |
+| 017-0013 | no | yes | Bogdan Vacaliuc | Protocase with high-quality digital print |
 
 (*) Serial number is formed by combining MyriadRF with DigiRED serial numbers separated with a '-'
 
