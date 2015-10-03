@@ -7,7 +7,7 @@ This page keeps track of the RASDR units that are part of the Beta Program / SAR
 | 059-0001 | no | yes | Stan Kurtz | |
 | 070-0014 | yes | yes | Bogdan Vacaliuc | |
 | 018-0010 | ? | no | Bogdan Vacaliuc | needs repair |
-| 004-0008 | no | no | David Fields | |
+| 004-0008 | no | yes | David Fields | |
 | 009-0022 | no | yes | Bogdan Vacaliuc | |
 | ?-000m | ? | no | Paul Oxley | using his own case |
 | 017-0013 | no | yes | Bogdan Vacaliuc | Protocase with high-quality digital print |
