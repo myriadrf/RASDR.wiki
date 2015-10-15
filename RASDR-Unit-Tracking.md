@@ -6,7 +6,7 @@ This page keeps track of the RASDR units that are part of the Beta Program / SAR
 | :------ | :------------: | :---: | :-------: | :-------- | :---- |
 | 059-0001 | no | | yes | Stan Kurtz | |
 | 193-0008 | yes | 1xRA13V1 5x1N4733A | yes | Bruce Randall (in transit) | |
-| 018-0010 | ? | | no | Bogdan Vacaliuc | needs repair |
+| 018-0010 | no | 1xRA13V1 5x1N4735JP 5x100ohm | yes | Tom Crowley (in transit) | |
 | 070-0014 | no | | yes | David Fields | |
 | 009-0022 | no | 1x1N914 | yes | Wayne McCain | |
 | ?-000m | ? | | no | Paul Oxley | using his own case |
@@ -16,4 +16,4 @@ This page keeps track of the RASDR units that are part of the Beta Program / SAR
 
 (*) A Pacifier is an adapter <img src="https://github.com/myriadrf/RASDR/raw/master/docs/myriadrf-x9-plug.jpg" width="64px" height="48px" /> fitted on the X9 connector of some MyriadRF boards to allow proper operation of the RUN/PROGRAM control.
 
-(*) GPIO protection involves (1x) forward-biased diode on the +5V output and (5x) zener diodes on the five gpio pins, reverse-biased to ground
+(*) GPIO protection involves (1x) forward-biased diode on the +5V output and (5x) zener diodes on the five gpio pins, reverse-biased to ground.  A 100ohm current-limit resistor should also be fitted on each GPIO signal pin.
