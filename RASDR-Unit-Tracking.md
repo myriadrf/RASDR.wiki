@@ -5,8 +5,8 @@ This page keeps track of the RASDR units that are part of the Beta Program / SAR
 | S/N (*) | Pacifier (*)  | GPIO(*) | Enclosure | Custodian | Notes |
 | :------ | :------------: | :---: | :-------: | :-------- | :---- |
 | 059-0001 | no | | yes | Stan Kurtz | |
-| 193-0008 | yes | 1xRA13V1 5x1N4733A | yes | Bruce Randall | |
-| 018-0010 | no | 1xRA13V1 5x1N4735JP 5x100ohm | yes | Tom Crowley | |
+| 193-0008 | yes | 1xRA13V1 5x1N4733A | yes | Bogdan Vacaliuc | |
+| 018-0010 | no | 1xRA13V1 5x1N4735JP 5x100ohm | yes | Bogdan Vacaliuc | |
 | 070-0014 | no | | yes | David Fields | |
 | 009-0022 | no | 1x1N914 | yes | Wayne McCain | |
 | ?-000m | ? | | no | Paul Oxley | using his own case |
