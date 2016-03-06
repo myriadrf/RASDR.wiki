@@ -8,7 +8,7 @@ This page keeps track of the RASDR units that are part of the Beta Program / SAR
 | 193-0008 | yes | 1xRA13V1 5x1N4733A | yes | Tom Crowley | |
 | 018-0010 | no | 1xRA13V1 5x1N4735JP 5x100ohm | yes | Paul Oxley | |
 | 070-0014 | yes | 1xRA13V1 5x1N4735JP | yes | David Fields | |
-| 009-0022 | no | 1x1N914 | yes | Wayne McCain | |
+| 009-0022 | no | 1x1N914 | yes | Bogdan Vacaliuc | becoming RASDR3 prototype |
 | ?-000m | ? | | no | Paul Oxley | using his own case |
 | 017-0013 | no | 1xRA13V1 5x1N4733A | yes | Dave Eckhardt | Protocase with high-quality digital print |
 
