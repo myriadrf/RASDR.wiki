@@ -7,42 +7,46 @@ Instructions for installing and using RASDR2 Devices.  Please read all the way t
 The device driver for Windows machines is available on the CD shipped with the unit in the driver/ folder.  You can also download the driver files from the distribution [website](http://rasdr.org/release/1.2.4.html).  The procedure to install the driver is as follows:
 
 1. From the CD, double click the `RASDR-authority.cer` file, and press 'Install Certificate'.
+  1. Make sure that you install the certificate into the 'Trusted Root Certification Store'.
+  1. Close the window and re-open the `RASDR-authority.cer` file after you have installed it to make sure that the certificate is trusted for 'all issuance policies' and 'all application policies' before you connect the RASDR device to your computer.
 1. Ensure the switch on the RASDR device is set to RUN (down).
 1. Connect the RASDR device via the supplied USB3 cable to a USB2 or USB3 port on the computer.
 1. In the new device dialog, choose your CD drive (or the location of where you downloaded the driver files) and tick search all subfolders.
 1. The device should be accepted by the OS and be listed as a `RASDR Radio Astronomy SDR Rx Interface`
 
-If something goes wrong (such as windows saying that the driver does not match your operating system), you can try again, only this time browsing to the specific folder for your operating system, and 32-bit (x86/) or 64-bit (x64/) under the drivers/_os_/_type_/.
+If something goes wrong (such as Windows saying that the driver does not match your operating system), please try again, only this time browsing to the specific folder for your operating system, and 32-bit (x86/) or 64-bit (x64/) under the drivers/_os_/_type_/.
+
+If Windows does not bring up a new hardware dialog at all, then please start the Device Manager with an Administrator privledge, browse to the `DigiRED_RX` device and press the 'Update Driver' button.  In the dialog box, use the 'Choose location to install driver...' and select the CD or the location where you downloaded the driver files.
 
 ## Software
 
 The primary software for using RASDR is `RASDRproc.exe` which is found on the CD in the RASDRproc/ folder.  You can also download software from the distribution [website](http://rasdr.org/release/1.2.4.html).  Please copy the software from the CD to your local hard disk or USB disk before using it.  The software writes log, data and configuration files into the folder that it is started from, so it is important to execute the software from a writable location on your computer.
 
 * RASDRproc
- * This is the program that can configure and calibrate the RASDR receiver.  Please run this program first after you connect a RASDR device to your computer.
- * Once you have defined the receiver parameters, there are more options available to you to gain access to the streaming data coming from the device.
- * The program displays time-series data, spectrum data and time-averaged total power data as graphs on the main page.
- * There are options for configuring the receiver, and for writing time-averaged power and spectral data to files on disk for post-processing or analysis.
- * The source code for the program is available on the github repository [\[1\]](https://github.com/myriadrf/RASDR/tree/master/host/RASDRproc).
+  * This is the program that can configure and calibrate the RASDR receiver.  Please run this program first after you connect a RASDR device to your computer.
+  * Once you have defined the receiver parameters, there are more options available to you to gain access to the streaming data coming from the device.
+  * The program displays time-series data, spectrum data and time-averaged total power data as graphs on the main page.
+  * There are options for configuring the receiver, and for writing time-averaged power and spectral data to files on disk for post-processing or analysis.
+  * The source code for the program is available on the github repository [\[1\]](https://github.com/myriadrf/RASDR/tree/master/host/RASDRproc).
 * plotcsv
- * This is a python script that can post-process spectrum files that are produced by RASDproc (and versions of RASDRviewer v1.2.2 and earlier).
- * It is distributed as a portable program with all of its dependencies packaged together (_which is why it is 27MB large_).
- * It is a command-line driven program
- * There is a file `go.bat` in the program folder that you can use to make using the program more convenient
- * If you do not have python, please edit the 'go.bat' script to say `@set PLOTCSV=plotcsv.exe`
- * An example spectrum file is provided along with the program and its support files.
- * The source code to the program is the python script `plotcsv.py` itself.
+  * This is a python script that can post-process spectrum files that are produced by RASDproc (and versions of RASDRviewer v1.2.2 and earlier).
+  * It is distributed as a portable program with all of its dependencies packaged together (_which is why it is 27MB large_).
+  * It is a command-line driven program
+  * There is a file `go.bat` in the program folder that you can use to make using the program more convenient
+  * If you do not have python, please edit the 'go.bat' script to say `@set PLOTCSV=plotcsv.exe`
+  * An example spectrum file is provided along with the program and its support files.
+  * The source code to the program is the python script `plotcsv.py` itself.
 * RASDRstreamer
- * This program can stream data from the RASDR device once it has been configured by RASDRproc at least once.
- * The program can co-exist with RASDRproc
- * RASDRstreamer can stream all data it receives to a disk file
- * The file will always be created in the same folder as the program; so if you want to stream to a special disk (such as an SSD or a RAID array you have), just copy the RASDRstreamer program folder (and the 3 .dll files that it needs) to the disk you want to write to.
- * The source code for the program is available on the github repository [\[2\]](https://github.com/myriadrf/RASDR/tree/master/host/RASDRstreamer).
+  * This program can stream data from the RASDR device once it has been configured by RASDRproc at least once.
+  * The program can co-exist with RASDRproc
+  * RASDRstreamer can stream all data it receives to a disk file
+  * The file will always be created in the same folder as the program; so if you want to stream to a special disk (such as an SSD or a RAID array you have), just copy the RASDRstreamer program folder (and the 3 .dll files that it needs) to the disk you want to write to.
+  * The source code for the program is available on the github repository [\[2\]](https://github.com/myriadrf/RASDR/tree/master/host/RASDRstreamer).
 * raw2iq
- * This program can interpret/convert raw data files that were generated by RASDRstreamer
- * The program can write out 16-bit signed I and Q samples to binary or ASCII files
- * raw data files contain control bits that must be stripped out and this program shows how to do it
- * The source code for the program is available on the github repository [\[3\]](https://github.com/myriadrf/RASDR/tree/master/host/raw2iq).
+  * This program can interpret/convert raw data files that were generated by RASDRstreamer
+  * The program can write out 16-bit signed I and Q samples to binary or ASCII files
+  * raw data files contain control bits that must be stripped out and this program shows how to do it
+  * The source code for the program is available on the github repository [\[3\]](https://github.com/myriadrf/RASDR/tree/master/host/raw2iq).
 
 You may also be interested in a program called [fftw-calc](https://github.com/bvacaliuc/fftw-calc) that can help to determine if your computer is capable of handing the data processing required for the combination of \{ sample rate, FFT frame size \} that you would like to use for your observations.
 
@@ -80,10 +84,10 @@ The RASDR2 receiver is suitable for use as an antenna interface in the UHF band.
     1. If you have a filter then you must have some amount of gain in front of the filter to prevent birdies.
 1. Construct your antenna and front end system.
 1. Calibrate your receiver before starting your observation.
- * Tune the RASDR to the desired frequency, set the gain parameters
- * Disconnect your antenna and connect a load to your front end
- * Use the IQ adjustment in the `RASDRproc` menu `Performance Parameters->Tuning Parameters` to balance the I/Q
- * Define your reference level by pressing the `SetPwrRef` button
+  * Tune the RASDR to the desired frequency, set the gain parameters
+  * Disconnect your antenna and connect a load to your front end
+  * Use the IQ adjustment in the `RASDRproc` menu `Performance Parameters->Tuning Parameters` to balance the I/Q
+  * Define your reference level by pressing the `SetPwrRef` button
 
 ## Troubleshooting
 
