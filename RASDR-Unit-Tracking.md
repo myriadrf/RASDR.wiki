@@ -2,17 +2,19 @@
 
 This page keeps track of the RASDR units that are part of the Beta Program / SARA Loaner Program.
 
-| S/N (*) | Pacifier (*)  | GPIO(*) | Enclosure | Custodian | Notes |
-| :------ | :------------: | :---: | :-------: | :-------- | :---- |
-| 059-0001 | no | | yes | Stan Kurtz | |
-| 193-0008 | yes | 1xRA13V1 5x1N4733A | yes | Bogdan Vacaliuc | |
-| 018-0010 | no | 1xRA13V1 5x1N4735JP 5x100ohm | yes | In Transit - Tony Bigbee | |
-| 070-0014 | yes | 1xRA13V1 5x1N4735JP | yes | David Fields | |
-| 009-0022 | no | 1x1N914 | yes | Bogdan Vacaliuc | becoming RASDR3 prototype |
-| ?-000m | ? | | no | Paul Oxley | using his own case |
-| 017-0013 | no | 1xRA13V1 5x1N4733A | yes | Bogdan Vacaliuc | Protocase with high-quality digital print |
+| S/N (*) | Shield (*) | Pacifier (*)  | GPIO(*) | Enclosure | Custodian | Notes |
+| :------ | :--------: | :------------: | :---: | :-------: | :-------- | :---- |
+| 059-0001 | no | no | | yes | Stan Kurtz | |
+| 193-0008 | yes | yes | 1xRA13V1 5x1N4733A | yes | Tony Bigbee | |
+| 018-0010 | no | no | 1xRA13V1 5x1N4735JP 5x100ohm | yes | Bogdan Vacaliuc | |
+| 070-0014 | no | yes | 1xRA13V1 5x1N4735JP | yes | David Fields | |
+| 009-0022 | yes | no | 1x1N914 | yes | Bogdan Vacaliuc | becoming RASDR3 prototype |
+| ?-000m | | ? | | no | Paul Oxley | using his own case |
+| 017-0013 | no | no | 1xRA13V1 5x1N4733A | yes | Bogdan Vacaliuc | Protocase with high-quality digital print |
 
 (*) Serial number is formed by combining MyriadRF with DigiRED serial numbers separated with a '-'
+
+(*) A Shield is a [metal frame](http://www.digikey.com/product-detail/en/laird-technologies-emi/BMI-S-204-F/903-1053-1-ND) <img src="http://media.digikey.com/Photos/Laird%20Tech%20Photos/BMI-S-204-F.jpg" width="64px" height="48px" /> that is soldered onto the MyriadRF board along with a [cover](http://www.digikey.com/product-detail/en/laird-technologies-emi/BMI-S-204-C/903-1016-ND) <img src="http://media.digikey.com/Photos/Laird%20Tech%20Photos/BMI-S-204-C.jpg" width="64px" height="48px" />.
 
 (*) A Pacifier is an adapter <img src="https://github.com/myriadrf/RASDR/raw/master/docs/myriadrf-x9-plug.jpg" width="64px" height="48px" /> fitted on the X9 connector of some MyriadRF boards to allow proper operation of the RUN/PROGRAM control.
 
