@@ -107,7 +107,7 @@ It is recommended that the user become a member of SARA:
 
 and joining the RASDR Users Group:
 
-[https://groups.yahoo.com/neo/groups/RASDR/info](https://groups.yahoo.com/neo/groups/RASDR/info)
+[https://groups.io/g/RASDR](https://groups.io/g/RASDR)
 
 The RASDR User Guide is provided on the CD, but it can also be downloaded [\[5\]](http://rasdr.org/release/1.2.4/RASDR-Users-manual-v1.7.5.pdf).  It contains detailed information on updating firmware, details on command and responses used by the firmware to setup and control the receiver as well as a variety of way that a radio telescope may be constructed with the RASDR device.
 
