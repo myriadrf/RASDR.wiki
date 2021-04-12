@@ -5,7 +5,7 @@ This page keeps track of the RASDR units that are part of the Beta Program / SAR
 | S/N (*) | Shield (*) | Pacifier (*)  | GPIO(*) | Enclosure | Custodian | Notes |
 | :------ | :--------: | :------------: | :---: | :-------: | :-------- | :---- |
 | 059-0001 | no | no | | yes | Stan Kurtz | |
-| 193-0008 | yes | yes | 1xRA13V1 5x1N4733A | yes | Bogdan Vacaliuc | |
+| 193-0008 | yes | yes | 1xRA13V1 5x1N4733A | yes | Ed Scott | |
 | 018-0010 | no | no | 1xRA13V1 5x1N4735JP 5x100ohm | yes | David Fields | |
 | 070-0014 | no | yes | 1xRA13V1 5x1N4735JP | yes | Bogdan Vacaliuc | needs USB3 repair |
 | 009-0022 | yes | no | 1x1N914 5x1N4735JP | yes | Bogdan Vacaliuc | needs USB3 repair |
