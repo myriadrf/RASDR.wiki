@@ -14,8 +14,9 @@ This page keeps track of the RASDR units that are part of the Beta Program / SAR
 
 (*) Serial number is formed by combining MyriadRF with DigiRED serial numbers separated with a '-'
 
-(*) A Shield is a [metal frame](http://www.digikey.com/product-detail/en/laird-technologies-emi/BMI-S-204-F/903-1053-1-ND) <img src="https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/010/114/273/BMI-S-204-F_sml.jpg" width="64px" height="48px" /> that is soldered onto the MyriadRF board along with a [cover](http://www.digikey.com/product-detail/en/laird-technologies-emi/BMI-S-204-C/903-1016-ND) <img src="https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/010/176/829/BMI-S-204-C_sml.jpg" width="64px" height="48px" />.
+(*) A Shield is a [metal frame](http://www.digikey.com/product-detail/en/laird-technologies-emi/BMI-S-204-F/903-1053-1-ND) <img src="https://github.com/user-attachments/assets/e6c54f07-8f59-4d37-ad44-4a1af20542d2" width="64px" height="48px" /> that is soldered onto the MyriadRF board along with a [cover](http://www.digikey.com/product-detail/en/laird-technologies-emi/BMI-S-204-C/903-1016-ND) <img src="https://github.com/user-attachments/assets/43ef94ea-7617-4e21-8cb1-dcb0e9a5c42c" width="64px" height="48px" />.
 
 (*) A Pacifier is an adapter <img src="https://github.com/myriadrf/RASDR/raw/master/docs/myriadrf-x9-plug.jpg" width="64px" height="48px" /> fitted on the X9 connector of some MyriadRF boards to allow proper operation of the RUN/PROGRAM control.
 
 (*) GPIO protection involves (1x) forward-biased diode on the +5V output and (5x) zener diodes on the five gpio pins, reverse-biased to ground.  A 100ohm current-limit resistor should also be fitted on each GPIO signal pin.
+
